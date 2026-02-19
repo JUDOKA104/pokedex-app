@@ -1,4 +1,4 @@
-import { createPortal } from 'react-dom'; // 1. On importe la magie de React
+import { createPortal } from 'react-dom';
 import type { Pokemon } from '../types';
 import { PokemonCard } from './PokemonCard';
 
